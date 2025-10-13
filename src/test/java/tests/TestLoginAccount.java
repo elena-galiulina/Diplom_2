@@ -1,5 +1,4 @@
 package tests;
-
 import account.Account;
 import account.AccountSteps;
 import io.qameta.allure.Description;
